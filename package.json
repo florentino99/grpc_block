@@ -1,0 +1,18 @@
+{
+  "name": "test_rpc",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+        "@mongodb-js/zstd": "^2.0.0",
+    "@triton-one/yellowstone-grpc": "2.0.0",
+    "axios": "^1.7.8",
+    "lodash": "^4.17.21",
+    "request-promise": "^4.2.6"
+  }
+}
